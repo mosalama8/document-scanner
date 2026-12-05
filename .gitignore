@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+results/*
+!results/.gitkeep
+!results/demo_*
+data/real_photos/
+data/benchmark/

@@ -1,0 +1,10 @@
+opencv-python>=4.8
+numpy>=1.24
+Pillow>=10.0
+
+# optional: searchable (OCR) PDF export
+# pytesseract>=0.3.10
+# pypdf>=4.0
+
+# dev
+pytest>=7.0
